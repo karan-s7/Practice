@@ -1,0 +1,121 @@
+
+.head {
+    background-color: #333;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    padding: 15px 0;
+    font-weight: bold;
+}
+
+
+body {
+    background-color: rgb(3, 3, 103);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.main {
+    display: flex;
+    justify-content: center;  /* Centering the nav bar */
+    background-color: rgb(20, 3, 3);
+    padding: 15px;
+    margin-left: 220px;  /* Adjusting for vertical navbar */
+    position: relative;  /* Ensures it stays below header */
+    z-index: 1;
+}
+
+.main ol {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+.main li {
+    display: inline-block;
+    margin: 5px;
+    
+}
+
+.main li:hover {
+    transform: scale(1.1);
+    transition: 0.5ms 
+}
+
+.main li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px 15px;
+    display: inline-block; 
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+}
+
+.main li a:hover {
+    color: red;
+    background-color: white;
+}
+
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+    align-items: center;
+    height: 50vh;
+    justify-content: space-around;
+    background-color: white;
+    
+    position: absolute; /* Keep it fixed if needed */
+    top: 60px; /* Adjust this value to move below the header */
+    left: 0;
+}
+
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+    padding: 10px;
+}
+
+.navbar a:hover {
+    color: red;
+    background-color: black;
+    border-radius: 5px;
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 70vh; /* Ensures it stays vertically centered */
+    margin-left: 220px; /* Prevent overlap with the vertical navbar */
+}
+
+h2 {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+span {
+    background: linear-gradient(45deg, #ff00ff, #ff6600, #00ccff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    font-size: 5rem;
+}

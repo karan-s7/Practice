@@ -1,0 +1,45 @@
+.id{
+    color: blue;
+    
+}
+.i{
+    color: red;
+    list-style-type: upper-roman;
+}
+ul{
+    background-color: chocolate;
+    
+}
+
+.karan{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.OL{
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    background-color: black;
+    
+    margin-top: 0%;
+    height: 50vh;
+    left: 0%;
+    padding: 0%;
+    
+}
+
+
+
+a {
+    text-decoration: none;
+    color: red;
+    
+}
+a:hover{
+    background-color: antiquewhite;
+color: whitesmoke;
+    
+
+}
